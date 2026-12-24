@@ -49,7 +49,7 @@
 
 ## 机械本体整体结构设计
 
-小桥采用小型人形设计，机身苗条，整机高度为 88 cm，质量为 13 kg。关键尺寸与质量以[整机规格表](#整机规格)为准。
+小桥采用小型人形设计，机身苗条，整机高度为 88 cm，质量为 13 kg。关键尺寸与质量以整机规格表为准。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ZerothRobot/openbridge/main/images/4.1-structure.png" alt="Zeroth Bridge 机身结构" width="640" />
