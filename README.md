@@ -5,13 +5,45 @@
 **文档版本** V1.0  
 **适用机型** 小桥 / Zeroth Bridge
 
+## 仓库介绍
+
+<table>
+  <thead>
+    <tr>
+      <th width="125">类别</th>
+      <th width="280">仓库</th>
+      <th width="510">主要内容</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>硬件仓库<br/>（本仓库）</td>
+      <td><a href="https://github.com/ZerothRobot/OpenBridge-Hardware-Hub">OpenBridge-Hardware-Hub</a></td>
+      <td>整机 STEP 装配模型、机械结构、整机规格、关节自由度与峰值力矩。</td>
+    </tr>
+    <tr>
+      <td>产品介绍</td>
+      <td><a href="https://github.com/ZerothRobot/openbridge">openbridge</a></td>
+      <td>小桥的产品定位、运动与作业能力，以及 OpenBridge 各仓库的使用入口。</td>
+    </tr>
+    <tr>
+      <td>软件仓库</td>
+      <td><a href="https://github.com/ZerothRobot/OpenBridge-Software-Hub">OpenBridge-Software-Hub</a></td>
+      <td>软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA 和 Pico APK。</td>
+    </tr>
+    <tr>
+      <td>训练工程</td>
+      <td><a href="https://github.com/ZerothRobot/OpenBridge-Training-Hub">OpenBridge-Training-Hub</a></td>
+      <td>小桥行走 Demo 的训练工程与 Sim to Sim 仿真验证。</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ## Assembly
 
-**[下载整机装配模型（STEP）](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/download/v1.0.0/ZerothBridge.zip)**　v1.0.0 · `ZerothBridge.zip` · 64 MB
-
-解压后，使用支持 STEP 格式的 CAD 软件打开 `ZerothBridge.stp`（约 349 MiB），即可查看小桥的整机装配结构。
-
-如需从 [v1.0.0 发布页](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/tag/v1.0.0) 下载，请在 **Assets** 下选择 `ZerothBridge.zip`。其他版本见 [Releases](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases)。
+**[下载整机装配模型（STEP）](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/download/v1.0.0/ZerothBridge.zip)**　[v1.0.0 发布页](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/tag/v1.0.0)　[Releases](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases)
 
 ---
 
@@ -60,42 +92,6 @@
     <tr><td>大腿</td><td align="right">2</td><td align="right">25 N·m</td></tr>
     <tr><td>膝盖</td><td align="right">1</td><td align="right">55 N·m</td></tr>
     <tr><td>踝关节</td><td align="right">2</td><td align="right">25 N·m</td></tr>
-  </tbody>
-</table>
-
----
-
-## 仓库介绍
-
-<table>
-  <thead>
-    <tr>
-      <th width="125">类别</th>
-      <th width="280">仓库</th>
-      <th width="510">主要内容</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>产品介绍</td>
-      <td><a href="https://github.com/ZerothRobot/openbridge">openbridge</a></td>
-      <td>小桥的产品定位、运动与作业能力，以及 OpenBridge 各仓库的使用入口。</td>
-    </tr>
-    <tr>
-      <td>硬件仓库<br/>（本仓库）</td>
-      <td><a href="https://github.com/ZerothRobot/OpenBridge-Hardware-Hub">OpenBridge-Hardware-Hub</a></td>
-      <td>整机 STEP 装配模型、机械结构、整机规格、关节自由度与峰值力矩。</td>
-    </tr>
-    <tr>
-      <td>软件仓库</td>
-      <td><a href="https://github.com/ZerothRobot/OpenBridge-Software-Hub">OpenBridge-Software-Hub</a></td>
-      <td>软件版本与发布说明（Release Notes）、升级镜像、刷机镜像、工具包、SDK、OTA 和 Pico APK。</td>
-    </tr>
-    <tr>
-      <td>训练工程</td>
-      <td><a href="https://github.com/ZerothRobot/OpenBridge-Training-Hub">OpenBridge-Training-Hub</a></td>
-      <td>小桥行走 Demo 的训练工程与 Sim to Sim 仿真验证。</td>
-    </tr>
   </tbody>
 </table>
 
