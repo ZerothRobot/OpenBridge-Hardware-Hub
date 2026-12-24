@@ -1,5 +1,4 @@
 # OpenBridge Hardware
-# OpenBridge Hardware
 
 这里是元点机器人 **小桥（Zeroth Bridge）** 的硬件仓库，提供整机装配模型、机械结构说明、整机规格和关节自由度配置。
 
