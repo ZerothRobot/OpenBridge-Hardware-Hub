@@ -43,7 +43,7 @@
 
 ## Assembly
 
-**[下载整机装配模型（STEP）](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/download/v1.0.0/ZerothBridge.zip)**　[v1.0.0 发布页](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/tag/v1.0.0)　[Releases](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases)
+**[下载整机装配模型（STEP）](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases/download/v1.0.0/ZerothBridge.zip)**　　[Releases](https://github.com/ZerothRobot/OpenBridge-Hardware-Hub/releases)
 
 ---
 
